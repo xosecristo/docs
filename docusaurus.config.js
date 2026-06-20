@@ -23,12 +23,12 @@ const config = {
   url: 'https://xosecristo.com',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Portfolio2026/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'xosecristo', // Usually your GitHub org/user name.
-  projectName: 'Portfolio', // Usually your repo name.
+  projectName: 'docs', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -76,7 +76,11 @@ const config = {
             position: 'left',
             label: 'Getting started',
           },
-          // {to: '/blog', label: 'Blog', position: 'left'},
+          // {
+          //   to: '/blog', 
+          //   label: 'Blog', 
+          //   position: 'left'
+          // },
           // {
           //   href: 'https://xosecristo.com/',
           //   label: 'Personal Website',
